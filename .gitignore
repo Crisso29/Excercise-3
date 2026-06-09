@@ -1,0 +1,20 @@
+# Dependencias de Node (¡Crucial!)
+node_modules/
+
+# Archivos de logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+*.log
+
+# Reportes de Testing (Por si activas el "coverage" en Jest más adelante)
+coverage/
+
+# Variables de entorno (Seguridad)
+.env
+.env.test
+.env.local
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
